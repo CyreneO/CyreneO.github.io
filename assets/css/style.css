@@ -101,11 +101,11 @@ body::after {
 
 @media (prefers-color-scheme: light) {
   body::before {
-    opacity: 0.55;
+    opacity: 0.6;
     background:
-      radial-gradient(58% 46% at 12% -4%, rgba(124, 92, 255, 0.16), transparent 68%),
-      radial-gradient(48% 42% at 92% 6%, rgba(56, 140, 255, 0.12), transparent 70%),
-      radial-gradient(72% 58% at 50% 112%, rgba(170, 96, 255, 0.1), transparent 72%);
+      radial-gradient(52% 42% at 14% -6%, rgba(112, 128, 255, 0.1), transparent 70%),
+      radial-gradient(46% 40% at 90% 2%, rgba(72, 148, 255, 0.09), transparent 72%),
+      radial-gradient(68% 54% at 50% 110%, rgba(150, 120, 255, 0.07), transparent 74%);
   }
   body::after {
     opacity: 0.02;
@@ -731,10 +731,9 @@ footer {
 
 /* ---------- 入场动画 ---------- */
 
+/* 默认就是可见的；动画失败或被禁用时，文字也照样在 */
 .reveal {
-  opacity: 0;
-  transform: translateY(14px);
-  animation: rise 0.85s cubic-bezier(0.22, 0.68, 0.32, 1) forwards;
+  animation: rise 0.85s cubic-bezier(0.22, 0.68, 0.32, 1) both;
 }
 
 .reveal:nth-child(2) { animation-delay: 0.08s; }
@@ -742,9 +741,9 @@ footer {
 .reveal:nth-child(4) { animation-delay: 0.24s; }
 
 @keyframes rise {
-  to {
-    opacity: 1;
-    transform: none;
+  from {
+    opacity: 0;
+    transform: translateY(14px);
   }
 }
 
@@ -760,8 +759,7 @@ footer {
     transition-duration: 0.001ms !important;
   }
   .reveal {
-    opacity: 1;
-    transform: none;
+    animation: none;
   }
 }
 

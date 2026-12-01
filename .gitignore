@@ -10,3 +10,6 @@ node_modules/
 dist/
 .npm-cache/
 *.log
+
+# 本地预览截图与临时脚本，不发布
+.preview/
