@@ -1,0 +1,12 @@
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# 依赖与构建产物（目前是纯静态站，用不到，先留着）
+node_modules/
+dist/
+.npm-cache/
+*.log

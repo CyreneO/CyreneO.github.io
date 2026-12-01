@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>写作 · WJ Zenith</title>
+  <meta name="description" content="WJZ 的笔记与文章，关于学习、工具、还有喜欢的东西。" />
+  <link rel="canonical" href="https://wjzenith.me/blog/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="写作 · WJ Zenith" />
+  <meta property="og:description" content="WJZ 的笔记与文章。" />
+  <meta property="og:url" content="https://wjzenith.me/blog/" />
+
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="../index.html">wjzenith.me</a>
+      <nav class="nav__links" aria-label="主导航">
+        <a href="../index.html#about">关于</a>
+        <a href="../index.html#now">现在</a>
+        <a href="index.html" aria-current="page">博客</a>
+        <a href="../index.html#contact">联系</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <header class="page-head">
+        <p class="eyebrow">Writing</p>
+        <h1>写一点东西。</h1>
+        <p>不追热点，也不赶进度。想清楚了就写下来。</p>
+      </header>
+
+      <ul class="post-list">
+        <li class="post-item">
+          <a href="hello-domain.html">
+            <span class="post-item__date">2026 · 12 · 01</span>
+            <p class="post-item__title">给未来的自己留一块地方</p>
+            <p class="post-item__desc">为什么我想要一个自己的域名，而不是只活在某个平台的页面里。</p>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap footer__inner">
+      <span>© <span id="year">2026</span> WJ Zenith</span>
+      <span><a href="../index.html">回到首页</a></span>
+    </div>
+  </footer>
+
+  <script src="../assets/js/stars.js" defer></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

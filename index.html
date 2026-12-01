@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WJ Zenith · 个人小站</title>
+  <meta name="description" content="WJZ 的个人小站：写代码、读点书、抬头看星星。这里放我的笔记与做过的东西。" />
+  <meta name="author" content="WJZ" />
+  <link rel="canonical" href="https://wjzenith.me/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="WJ Zenith · 个人小站" />
+  <meta property="og:description" content="WJZ 的个人小站：写代码、读点书、抬头看星星。" />
+  <meta property="og:url" content="https://wjzenith.me/" />
+  <meta property="og:site_name" content="WJ Zenith" />
+  <meta name="twitter:card" content="summary" />
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="index.html">wjzenith.me</a>
+      <nav class="nav__links" aria-label="主导航">
+        <a href="#about">关于</a>
+        <a href="#now">现在</a>
+        <a href="blog/">博客</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+
+      <section class="hero">
+        <p class="eyebrow reveal">WJ Zenith</p>
+        <h1 class="reveal">你好，我是<em>WJZ</em>。</h1>
+        <p class="hero__lead reveal">
+          一个在写代码和看星星之间来回走的人。这里放我的笔记、做过的东西，
+          还有一些还没想明白、但很想找人聊聊的问题。
+        </p>
+        <div class="hero__meta reveal">
+          <span class="dot" aria-hidden="true"></span>
+          <span>现在 · 正在搭这个小站</span>
+          <span aria-hidden="true">/</span>
+          <span>wjzenith.me</span>
+        </div>
+        <div class="actions reveal">
+          <a class="btn" href="blog/">
+            读博客
+            <span aria-hidden="true">→</span>
+          </a>
+          <a class="btn btn--ghost" href="#about">先认识一下</a>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="section__head"><h2>关于</h2></div>
+        <div class="prose">
+          <p>
+            我是 WJZ，这个名字来自我的首字母，加上 <strong>Zenith</strong>——天顶，
+            夜里离星星最近的那个点。
+          </p>
+          <p>
+            平时写一点前端，也在学后端和工具链。喜欢把乱糟糟的事情拆开、摆整齐，
+            然后再一点点拼回去；喜欢的东西会认真喜欢很久，比如游戏、比如好看的界面。
+          </p>
+          <p>
+            这个站点是我的一块自留地。不追热点，也不着急更新，
+            想到什么就写一点，慢慢长。
+          </p>
+        </div>
+      </section>
+
+      <section id="now">
+        <div class="section__head"><h2>现在</h2></div>
+        <ul class="cards">
+          <li class="card">
+            <span class="card__index">01</span>
+            <div class="card__body">
+              <p class="card__title">搭这个小站 <span class="tag tag--live">进行中</span></p>
+              <p class="card__desc">从零开始：目录结构、样式、部署，顺便把域名解析弄明白。</p>
+            </div>
+          </li>
+          <li class="card">
+            <span class="card__index">02</span>
+            <div class="card__body">
+              <p class="card__title">补 Git 的课</p>
+              <p class="card__desc">分支、合并、冲突……那些一开始觉得玄的东西，正在一点点变清楚。</p>
+            </div>
+          </li>
+          <li class="card">
+            <span class="card__index">03</span>
+            <div class="card__body">
+              <p class="card__title">攒一些想写的东西</p>
+              <p class="card__desc">关于学习、关于喜欢的东西，以及那些「当时要是有人告诉我」的瞬间。</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="writing">
+        <div class="section__head"><h2>写作</h2></div>
+        <ul class="cards">
+          <li>
+            <a class="card" href="blog/hello-domain.html">
+              <span class="card__index">2026.12</span>
+              <div class="card__body">
+                <p class="card__title">给未来的自己留一块地方</p>
+                <p class="card__desc">为什么我想要一个自己的域名，而不是只活在某个平台的页面里。</p>
+              </div>
+              <span class="card__arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li>
+            <a class="card" href="blog/">
+              <span class="card__index">···</span>
+              <div class="card__body">
+                <p class="card__title">全部文章</p>
+                <p class="card__desc">目前还很空，但会慢慢变多的。</p>
+              </div>
+              <span class="card__arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section id="contact">
+        <div class="section__head"><h2>找到我</h2></div>
+        <ul class="links">
+          <li>
+            <a class="link" href="https://github.com/">
+              <span class="link__label">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+                GitHub
+              </span>
+              <span class="link__hint">@your-name</span>
+            </a>
+          </li>
+          <li>
+            <a class="link" href="mailto:hi@wjzenith.me">
+              <span class="link__label">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="1.5" y="3" width="13" height="10" rx="2"/><path d="m2 4.5 6 4.5 6-4.5"/></svg>
+                邮箱
+              </span>
+              <span class="link__hint">hi@wjzenith.me</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap footer__inner">
+      <span>© <span id="year">2026</span> WJ Zenith</span>
+      <span>用一点点星光搭起来 · <a href="blog/">写作</a></span>
+    </div>
+  </footer>
+
+  <script src="assets/js/stars.js" defer></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
