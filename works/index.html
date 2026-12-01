@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>发明 · WJ Zenith</title>
+  <meta name="description" content="WJZ 做出来的东西：工具、实验，还有没成型的半成品。" />
+  <link rel="canonical" href="https://wjzenith.me/works/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="发明 · WJ Zenith" />
+  <meta property="og:description" content="WJZ 做出来的东西：工具、实验，还有没成型的半成品。" />
+  <meta property="og:url" content="https://wjzenith.me/works/" />
+
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="../index.html">wjzenith.me</a>
+      <nav class="nav__links" aria-label="主导航">
+        <a href="../log/">日志</a>
+        <a href="../blog/">博客</a>
+        <a href="index.html" aria-current="page">发明</a>
+        <a href="../fun/">娱乐</a>
+        <a href="../index.html#about">关于</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <header class="page-head">
+        <p class="eyebrow">Works</p>
+        <h1>做出来的东西。</h1>
+        <p>工具、实验、半成品。幼稚的也摆出来。</p>
+      </header>
+
+      <ul class="post-list">
+        <li class="post-item">
+          <div class="post-item__body">
+            <span class="post-item__date">2026 · 12 · 进行中</span>
+            <p class="post-item__title">WJ Zenith · 这个小站</p>
+            <p class="post-item__desc">
+              纯静态：手写的 HTML 和 CSS，加一点 canvas 画星屑。没有框架、没有构建，
+              改完直接推到 GitHub，Pages 自己会好。
+            </p>
+          </div>
+        </li>
+        <li class="post-item">
+          <div class="post-item__body">
+            <span class="post-item__date">2026 · 12 · 练习中</span>
+            <p class="post-item__title">Git 分支与合并</p>
+            <p class="post-item__desc">
+              在头歌平台上练的：master / develop 两条线，最后合出
+              <code>Learning Git is easy,simple</code>。
+            </p>
+          </div>
+        </li>
+      </ul>
+
+      <p class="empty-note">更多东西还在路上。</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap footer__inner">
+      <span>© <span id="year">2026</span> WJ Zenith</span>
+      <span><a href="../index.html">回到首页</a></span>
+    </div>
+  </footer>
+
+  <script src="../assets/js/stars.js" defer></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

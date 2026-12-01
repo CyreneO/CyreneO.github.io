@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>日志 · WJ Zenith</title>
+  <meta name="description" content="WJZ 的碎记：想到什么记一笔，不一定成篇。" />
+  <link rel="canonical" href="https://wjzenith.me/log/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="日志 · WJ Zenith" />
+  <meta property="og:description" content="WJZ 的碎记：想到什么记一笔，不一定成篇。" />
+  <meta property="og:url" content="https://wjzenith.me/log/" />
+
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="../index.html">wjzenith.me</a>
+      <nav class="nav__links" aria-label="主导航">
+        <a href="index.html" aria-current="page">日志</a>
+        <a href="../blog/">博客</a>
+        <a href="../works/">发明</a>
+        <a href="../fun/">娱乐</a>
+        <a href="../index.html#about">关于</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <header class="page-head">
+        <p class="eyebrow">Log</p>
+        <h1>日志。</h1>
+        <p>一时一地的碎记。想到什么记一笔，不一定成篇。</p>
+      </header>
+
+      <ul class="post-list">
+        <li class="post-item">
+          <div class="post-item__body">
+            <span class="post-item__date">2026 · 12 · 01</span>
+            <p class="post-item__title">小站上线了</p>
+            <p class="post-item__desc">
+              <code>cyreneo.github.io</code> 能打开了。域名还在备案初审，所以先住在这个地址里。
+            </p>
+          </div>
+        </li>
+        <li class="post-item">
+          <div class="post-item__body">
+            <span class="post-item__date">2026 · 12 · 01</span>
+            <p class="post-item__title">三件容易混的事</p>
+            <p class="post-item__desc">
+              域名实名认证、ICP 备案、公安联网备案——听起来像一件事，其实是三件。
+              今天总算把它们分清楚了。
+            </p>
+          </div>
+        </li>
+        <li class="post-item">
+          <div class="post-item__body">
+            <span class="post-item__date">2026 · 12 · 01</span>
+            <p class="post-item__title">第一次 push 失败</p>
+            <p class="post-item__desc">
+              报了个 <code>couldn't create signal pipe</code>。折腾半天，原来不是密码错了。
+            </p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap footer__inner">
+      <span>© <span id="year">2026</span> WJ Zenith</span>
+      <span><a href="../index.html">回到首页</a></span>
+    </div>
+  </footer>
+
+  <script src="../assets/js/stars.js" defer></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

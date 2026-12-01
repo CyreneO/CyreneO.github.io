@@ -6,9 +6,24 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://wjzenith.me/log/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://wjzenith.me/blog/</loc>
     <lastmod>2026-12-01</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://wjzenith.me/works/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://wjzenith.me/fun/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://wjzenith.me/blog/hello-domain.html</loc>
